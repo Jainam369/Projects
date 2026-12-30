@@ -6,7 +6,7 @@ This repository contains my research projects in theoretical and computational c
 1) Interacting DM-DE : In this file I have tried to replicate the numerical analysis of the paper https://arxiv.org/abs/2604.08449v2 in ipynb file, and estimated the mean values and contour plots of model parameters in addition with  H0 and Omega_m. I have taken an inspiration
 of the structure of the code from https://github.com/sleonardokap/cosmological_data.
 
-Here only, I have also shown the numerical analysis plots and model parameters mean value  of the paper https://arXiv.org/abs/2608.05032v1 (Table 2) which I have tried to reproduce.
+Here only, I have also shown the numerical analysis plots and model parameters mean value  of the paper https://arXiv.org/abs/2608.05032v1 (Table 2) which I have tried to reproduce. https://github.com/Jainam369/Interacting-DM-DE/tree/main, this is an Vivian Poulin, Tristan Smith and Tanvi Karwal, AxiCLASS repository which I then modified according to the model requirement.
 
 
 
